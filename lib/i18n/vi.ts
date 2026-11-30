@@ -131,7 +131,7 @@ export const vi = {
     badge: "Miễn phí · Không cần tài khoản",
     title: "Học và dạy tiếng Trung nhanh hơn",
     subtitle:
-      "Dán bài một lần, lấy ra ngay bảng từ, slide, thẻ Anki, đề trắc nghiệm và phiếu tập viết. Tất cả chạy trên trình duyệt của bạn.",
+      "Dán bài hoặc chọn bộ từ HSK 3.0 có sẵn, lấy ra ngay bảng từ, slide, thẻ Anki, đề trắc nghiệm và phiếu tập viết. Tất cả chạy trên trình duyệt của bạn.",
     ctaPrimary: "Xem công cụ",
     ctaSecondary: "Hướng dẫn sử dụng",
     trustNote: "Chữ bạn gõ chỉ xử lý trên máy bạn, không gửi đi đâu.",
@@ -176,7 +176,7 @@ export const vi = {
       lesson: {
         title: "Soạn bài",
         description:
-          "Dán bài khóa hoặc danh sách từ một lần, rồi lấy ra bảng từ (copy vào Word, Google Docs, Sheets, Zalo, Quizlet), thẻ Anki, đề trắc nghiệm và phiếu tập viết cho buổi học.",
+          "Dán bài khóa, danh sách từ hoặc chọn bộ từ HSK 3.0 làm sẵn, rồi lấy ra bảng từ (copy vào Word, Google Docs, Sheets, Zalo, Quizlet), thẻ Anki, đề trắc nghiệm và phiếu tập viết cho buổi học.",
         cta: "Soạn bài",
       },
       lookup: {
@@ -389,6 +389,7 @@ export const vi = {
       "Dán giáo án một lần, lấy ra mọi thứ cần cho buổi học. Miễn phí, không cần tài khoản.",
     points: [
       "Dán nguyên giáo án từ Word, PDF: web tự tách từ mới, Pinyin, nghĩa và bài khóa",
+      "Bộ từ HSK 3.0 làm sẵn: chọn cấp 1–6, chọn bài hoặc khoảng từ, có ngay chữ Hán, Pinyin, nghĩa",
       "Bảng từ có Hán Việt, HSK: copy vào Word, Google Docs, Sheets, Zalo, Quizlet hoặc in A4",
       "Slide PowerPoint mỗi từ một trang, dùng mẫu có sẵn hoặc mẫu riêng",
       "Thẻ Anki, đề trắc nghiệm kèm đáp án và phiếu tập viết từ cùng danh sách từ",
@@ -409,6 +410,11 @@ export const vi = {
         question: "Dùng file Word có sẵn được không?",
         answer:
           "Được. Trong Soạn bài, bấm “Chọn file Word (.docx)” hoặc copy cả giáo án rồi dán vào ô “Dán cả bài vào đây”. Web tự tách từ mới (giữ Pinyin, nghĩa thầy cô đã ghi) và bài khóa; các dòng không có chữ Hán được bỏ qua và liệt kê lại để thầy cô kiểm tra.",
+      },
+      {
+        question: "Có sẵn từ vựng HSK để khỏi gõ tay không?",
+        answer:
+          "Có. Trong Soạn bài (và ở Tạo thẻ Anki, Trắc nghiệm, Phiếu tập viết), mở “Lấy từ bộ HSK 3.0 làm sẵn”, chọn cấp HSK 1–6 rồi chọn bài (20 từ mỗi bài) hoặc gõ khoảng từ, ví dụ từ 1 đến 20. Chữ Hán, Pinyin và nghĩa tiếng Việt được thêm vào danh sách từ; sau đó thầy cô vẫn sửa, xoá, thêm từ như thường. Từ theo danh sách HSK 3.0 chính thức (GF 0025-2021); vài từ chưa có nghĩa tiếng Việt trong nguồn thì để trống.",
       },
       {
         question: "Học viên có cần tạo tài khoản hay cài gì không?",
@@ -899,13 +905,7 @@ export const vi = {
     exampleCount: "Số câu ví dụ mỗi thẻ",
     machineTag: "dịch máy",
     button: "Tạo bộ thẻ",
-    pickTitle: "Thêm từ theo cấp HSK",
-    pickLevel: "Cấp",
-    pickPart: "Phần",
-    pickPartN: "Phần {n}/{total}",
-    pickButton: "Thêm vào danh sách",
     pickSkipKnown: "Bỏ qua từ đã đánh dấu “đã biết” trong Đọc hiểu",
-    pickHint: "Thêm mọi từ HSK 3.0 của một cấp vào ô trên. Cấp có hơn 1000 từ được chia thành nhiều phần.",
     pickDone: "Đã thêm {n} từ HSK {level}",
     pickKnown: "bỏ qua {n} từ đã biết",
     pickAlready: "{n} từ đã có sẵn",
@@ -1475,7 +1475,7 @@ export const vi = {
   lesson: {
     title: "Soạn bài",
     subtitle:
-      "Dán bài khóa hoặc danh sách từ một lần, rồi lấy ra bảng từ, thẻ Anki, đề trắc nghiệm và phiếu tập viết cho buổi học.",
+      "Dán bài khóa, danh sách từ hoặc chọn bộ từ HSK 3.0 làm sẵn, rồi lấy ra bảng từ, thẻ Anki, đề trắc nghiệm và phiếu tập viết cho buổi học.",
     lessons: "Bài của bạn",
     newLesson: "Bài mới",
     defaultName: "Bài {n}",
@@ -1600,6 +1600,31 @@ export const vi = {
       },
       privacy: "File của bạn chỉ được đọc trên máy này, không gửi đi đâu.",
     },
+  },
+  hskSet: {
+    title: "Lấy từ bộ HSK 3.0 làm sẵn",
+    hint: "Chọn cấp HSK rồi chọn bài hoặc khoảng từ: có sẵn chữ Hán, Pinyin và nghĩa tiếng Việt.",
+    level: "Cấp",
+    loading: "Đang tải danh sách từ…",
+    loadFailed: "Không tải được danh sách từ. Kiểm tra mạng rồi bấm lại cấp HSK.",
+    lesson: "Bài (20 từ mỗi bài)",
+    lessonOption: "Bài {n} · từ {from}–{to}",
+    custom: "Khoảng tự chọn",
+    from: "Từ số",
+    to: "Đến số",
+    count: "{n} từ:",
+    badRange: "Nhập số từ 1 đến {total}.",
+    noMeaning: "{n} từ chưa có nghĩa tiếng Việt trong nguồn, để trống để thầy cô tự điền.",
+    add: "Thêm vào danh sách từ",
+    use: "Dùng các từ này",
+    editNote: "Thêm xong vẫn sửa, xoá hay thêm từ trong danh sách như thường.",
+    replaceNote: "Thay nội dung ô bên dưới; sửa tiếp trong ô như thường.",
+    added: "Đã thêm {n} từ ({set}).",
+    already: "Các từ này đã có trong danh sách.",
+    lessonName: "HSK {level} · Bài {n}",
+    rangeName: "HSK {level} · từ {from}–{to}",
+    source:
+      "Danh sách HSK 3.0 chính thức (GF 0025-2021, qua ivankra/hsk30, MIT), theo thứ tự của danh sách. Nghĩa tiếng Việt: CVDICT (CC BY-SA 4.0).",
   },
   maker: {
     eyebrow: "Ai làm trang này",

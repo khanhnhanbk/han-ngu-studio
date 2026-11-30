@@ -5,6 +5,7 @@ import type { EmbeddableToolProps } from "@/components/lesson/types";
 import { useEffect, useMemo, useState } from "react";
 
 import { FileInput } from "@/components/FileInput";
+import { HskSetPicker } from "@/components/hsk-set/HskSetPicker";
 import { Footer } from "@/components/Footer";
 import { DownloadIcon } from "@/components/icons/download";
 import { PrinterIcon } from "@/components/icons/printer";
@@ -233,6 +234,9 @@ export function QuizTool({ initialWords, embedded = false }: EmbeddableToolProps
                   {/* Inside Soạn bài the words come from the lesson, so the word box is hidden. */}
                   {!embedded && (
                     <>
+                      <div className="mb-4">
+                        <HskSetPicker mode="replace" onPick={(p) => setText(p.shown.map((r) => r[0]).join("\n"))} />
+                      </div>
                       <textarea
                         className="hanzi w-full resize-y rounded-lg border border-ink-900/10 p-4 text-lg focus:outline-none focus:ring-2 focus:ring-brand-500"
                         rows={8}

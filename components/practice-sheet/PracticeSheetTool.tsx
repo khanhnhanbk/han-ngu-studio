@@ -33,6 +33,7 @@ import { sheetFontVariables } from "@/app/tools/practice-sheet/fonts";
 import { PrinterIcon } from "@/components/icons/printer";
 import { IconButton } from "@/components/icons/trigger";
 import { FileInput } from "@/components/FileInput";
+import { HskSetPicker } from "@/components/hsk-set/HskSetPicker";
 
 const SAMPLE = "永和九年岁在癸丑暮春之初";
 
@@ -320,6 +321,11 @@ export function PracticeSheetTool({ initialWords, embedded = false }: Embeddable
 
               <div className={embedded ? "card" : "card mt-8"}>
                 {/* Inside Soạn bài the characters come from the lesson, so the text box is hidden. */}
+                {!embedded && (
+                  <div className="mb-4">
+                    <HskSetPicker mode="replace" onPick={(p) => setText(p.shown.map((r) => r[0]).join(""))} />
+                  </div>
+                )}
                 {!embedded && (
                   <textarea
                     className="hanzi w-full resize-y rounded-lg border border-ink-900/10 p-4 text-lg focus:outline-none focus:ring-2 focus:ring-brand-500"

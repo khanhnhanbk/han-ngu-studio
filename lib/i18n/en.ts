@@ -137,7 +137,7 @@ export const en: Dictionary = {
     badge: "Free · No account needed",
     title: "Learn and teach Chinese faster",
     subtitle:
-      "Paste a lesson once and get a word table, slides, an Anki deck, a quiz and practice sheets straight away. Everything runs in your browser.",
+      "Paste a lesson or pick a ready-made HSK 3.0 word set, and get a word table, slides, an Anki deck, a quiz and practice sheets straight away. Everything runs in your browser.",
     ctaPrimary: "See the tools",
     ctaSecondary: "User guide (Vietnamese)",
     trustNote: "What you type is processed on your device and never sent anywhere.",
@@ -182,7 +182,7 @@ export const en: Dictionary = {
       lesson: {
         title: "Lesson builder",
         description:
-          "Paste a lesson text or a word list once, then get a word table (copy into Word, Google Docs, Sheets, chat apps, Quizlet), an Anki deck, a quiz and a practice sheet for the class.",
+          "Paste a lesson text or a word list, or pick a ready-made HSK 3.0 word set, then get a word table (copy into Word, Google Docs, Sheets, chat apps, Quizlet), an Anki deck, a quiz and a practice sheet for the class.",
         cta: "Build a lesson",
       },
       lookup: {
@@ -395,6 +395,7 @@ export const en: Dictionary = {
       "Paste your handout once and take out everything the class needs. Free, no account.",
     points: [
       "Paste a whole handout from Word or a PDF: new words, Pinyin, meanings and text are sorted for you",
+      "Ready-made HSK 3.0 word sets: pick level 1–6 and a lesson or range, and get the characters, Pinyin and meanings",
       "A word table with Sino-Vietnamese and HSK: copy into Word, Google Docs, Sheets, Zalo, Quizlet or print A4",
       "PowerPoint slides, one word per slide, from a built-in template or your own",
       "Anki deck, quiz with answer key and practice sheets from the same word list",
@@ -414,6 +415,11 @@ export const en: Dictionary = {
         question: "Can I use a Word file I already have?",
         answer:
           "Yes. In the Lesson builder, click “Choose a Word file (.docx)”, or copy the whole handout and paste it into the “Paste the whole handout here” box. The site sorts out the new words (keeping your own Pinyin and meanings) and the text; lines without Chinese characters are skipped and listed so you can check them.",
+      },
+      {
+        question: "Is HSK vocabulary built in, so I don't have to type it?",
+        answer:
+          "Yes. In the Lesson builder (and in the Anki deck builder, Quiz and Practice sheet), open “Ready-made HSK 3.0 word sets”, pick HSK level 1–6, then a lesson (20 words each) or a range such as words 1 to 20. The characters, Pinyin and Vietnamese meanings go into the word list, and you can still edit, delete or add words as usual. Words follow the official HSK 3.0 list (GF 0025-2021); the few without a Vietnamese meaning in the source are left blank.",
       },
       {
         question: "Do students need an account or to install anything?",
@@ -901,13 +907,7 @@ export const en: Dictionary = {
     exampleCount: "Example sentences per card",
     machineTag: "machine-translated",
     button: "Build deck",
-    pickTitle: "Add words by HSK level",
-    pickLevel: "Level",
-    pickPart: "Part",
-    pickPartN: "Part {n}/{total}",
-    pickButton: "Add to the list",
     pickSkipKnown: "Skip words marked “known” in the Reader",
-    pickHint: "Adds every HSK 3.0 word of a level to the box above. Levels with more than 1000 words are split into parts.",
     pickDone: "Added {n} HSK {level} words",
     pickKnown: "skipped {n} known words",
     pickAlready: "{n} were already listed",
@@ -1472,7 +1472,7 @@ export const en: Dictionary = {
   lesson: {
     title: "Lesson builder",
     subtitle:
-      "Paste a lesson text or a word list once, then get a word table, an Anki deck, a quiz and a practice sheet for the class.",
+      "Paste a lesson text or a word list, or pick a ready-made HSK 3.0 word set, then get a word table, an Anki deck, a quiz and a practice sheet for the class.",
     lessons: "Your lessons",
     newLesson: "New lesson",
     defaultName: "Lesson {n}",
@@ -1597,6 +1597,31 @@ export const en: Dictionary = {
       },
       privacy: "Your file is read on this device only and never sent anywhere.",
     },
+  },
+  hskSet: {
+    title: "Ready-made HSK 3.0 word sets",
+    hint: "Pick an HSK level, then a lesson or a range: characters, Pinyin and Vietnamese meanings filled in.",
+    level: "Level",
+    loading: "Loading the word list…",
+    loadFailed: "Could not load the word list. Check your connection and pick the level again.",
+    lesson: "Lesson (20 words each)",
+    lessonOption: "Lesson {n} · words {from}–{to}",
+    custom: "Custom range",
+    from: "From no.",
+    to: "To no.",
+    count: "{n} words:",
+    badRange: "Enter numbers from 1 to {total}.",
+    noMeaning: "{n} words have no Vietnamese meaning in the source; left blank for you to fill in.",
+    add: "Add to the word list",
+    use: "Use these words",
+    editNote: "You can still edit, delete or add words in the list afterwards.",
+    replaceNote: "Replaces the box below; keep editing it as usual.",
+    added: "Added {n} words ({set}).",
+    already: "These words are already in the list.",
+    lessonName: "HSK {level} · Lesson {n}",
+    rangeName: "HSK {level} · words {from}–{to}",
+    source:
+      "Official HSK 3.0 list (GF 0025-2021, via ivankra/hsk30, MIT), in the list's order. Vietnamese meanings: CVDICT (CC BY-SA 4.0).",
   },
   maker: {
     eyebrow: "Who made this",

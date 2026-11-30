@@ -40,6 +40,16 @@ Bản có ảnh từng bước: https://han-ngu-studio.vercel.app/guide (cuối 
    - Dòng không có chữ Hán (tiêu đề, ghi chú, dòng pinyin rời, số trang): bỏ qua. Bấm **Xem … dòng đã bỏ qua** để kiểm tra.
 4. Bài mới (chưa có gì) sẽ lấy dòng đầu tiên làm **Tên bài**. Dán thêm lần nữa thì nội dung được nối vào, từ trùng không thêm lại.
 
+## Lấy từ bộ HSK 3.0 làm sẵn (không phải gõ tay)
+
+1. Bấm vào dòng **Lấy từ bộ HSK 3.0 làm sẵn** (ngay dưới ô **Dán cả bài vào đây**).
+2. Bấm một cấp: **HSK 1** … **HSK 6** (có cả **HSK 7-9**). Danh sách của cấp đó tải về lần đầu (khoảng 30–70 KB).
+3. Chọn **Bài (20 từ mỗi bài)**, ví dụ "Bài 1 · từ 1–20"; hoặc gõ khoảng ở **Từ số** và **Đến số**, ví dụ 1 và 10. Từ theo đúng thứ tự của danh sách HSK 3.0 chính thức (GF 0025-2021); danh sách không chia bài, nên "bài" ở đây là 20 từ liền nhau.
+4. Xem dòng "… từ:" để biết những từ sẽ thêm, rồi bấm **Thêm vào danh sách từ**. Mỗi từ vào ô **Từ mới** một dòng, có Pinyin và nghĩa tiếng Việt, ví dụ `爱好 àihào – thích; đam mê`. Bài còn trống sẽ được đặt tên, ví dụ "HSK 2 · Bài 1".
+5. Sau đó sửa, xóa hay thêm từ trong ô **Từ mới** như thường; mọi thẻ (Bảng từ, Slide, Thẻ Anki, Trắc nghiệm, Phiếu tập viết) dùng danh sách đã sửa.
+
+Vài từ chưa có nghĩa tiếng Việt trong nguồn (CVDICT): web để trống phần nghĩa và báo số từ đó, thầy cô tự điền. Từ đã có trong danh sách không thêm lại.
+
 ## Làm slide
 
 1. Mở thẻ **Slide**.

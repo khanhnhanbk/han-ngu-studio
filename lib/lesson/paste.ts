@@ -145,7 +145,7 @@ function splitRest(rest: string, chars: number): { pinyin: string; meaning: stri
     };
   }
   // Only Latin words, all of them syllables, and no tone mark at all ("ba me"): too unsure, keep it as the meaning.
-  const bare = (t: string) => t.replace(/[,;/]+$/, "");
+  const bare = (t: string) => t.replace(/[,;/:：]+$/, "");
   if (
     tokens.length > 2 &&
     !TONE_MARK.test(text) &&
@@ -175,7 +175,7 @@ function splitRest(rest: string, chars: number): { pinyin: string; meaning: stri
   const pinyin = tokens
     .slice(0, n)
     .join(" ")
-    .replace(/[,;]+$/, "");
+    .replace(/[,;:：]+$/, "");
   const meaning = tokens
     .slice(n)
     .join(" ")
@@ -194,7 +194,8 @@ export function parseWordLine(line: string): WordEntry | null {
   if (!trimmed) return null;
   const run = HAN_RUN.exec(trimmed)?.[0];
   if (!run) return { word: trimmed, pinyin: "", meaning: "" };
-  const rest = trimmed.slice(run.length).split(SEPARATOR).join(" ");
+  // Only the separator right after the word: a ":" or " - " inside the meaning stays.
+  const rest = trimmed.slice(run.length).replace(SEPARATOR, " ");
   return { word: run, ...splitRest(rest, Array.from(run).length) };
 }
 

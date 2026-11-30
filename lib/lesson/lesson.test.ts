@@ -217,3 +217,18 @@ describe("splitPaste", () => {
     expect(docxText(new Uint8Array([1, 2, 3]))).toBeNull();
   });
 });
+
+describe("parseWordLine separators", () => {
+  it.each([
+    ["学习 xuéxí – học", "học"],
+    ["学习\txuéxí\thọc", "học"],
+    ["学习 – xuéxí – học", "học"],
+    ["学习: xuéxí: học", "học"],
+    ["主流 zhǔliú – dòng chính; nghĩa bóng: điểm cốt lõi", "dòng chính; nghĩa bóng: điểm cốt lõi"],
+    ["主流 zhǔliú – A - B", "A - B"],
+  ])("%s", (line, meaning) => {
+    const e = parseWordLine(line)!;
+    expect(e.pinyin.replace(/[:：]/g, "")).toBe(e.pinyin);
+    expect(e.meaning).toBe(meaning);
+  });
+});
