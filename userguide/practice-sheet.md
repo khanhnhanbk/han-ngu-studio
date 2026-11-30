@@ -11,10 +11,11 @@ Tạo phiếu luyện viết khổ A4: mỗi chữ có một ô chữ mẫu màu
 
 ### 1. Nhập chữ Hán
 
-Có hai cách:
+Có ba cách:
 
 - **Gõ hoặc dán** chữ Hán vào ô lớn ở đầu trang ("Nhập hoặc dán chữ Hán vào đây…").
 - Bấm nút **Chọn file** dưới dòng **Hoặc tải file (.txt, .csv)** và chọn file trên máy.
+- Mở **Lấy từ bộ HSK 3.0 làm sẵn** ở trên ô lớn: bấm một cấp HSK, chọn **Bài (20 từ mỗi bài)** hoặc gõ **Từ số** / **Đến số**, rồi bấm **Dùng các từ này**. Chữ của các từ đó thay vào ô lớn.
 
 Chỉ chữ Hán được giữ lại; dấu câu, khoảng trắng, chữ Latin và số sẽ bị bỏ qua.
 Dòng **Số chữ: … / 300** cho biết bạn đã nhập bao nhiêu chữ (tối đa 300 chữ).

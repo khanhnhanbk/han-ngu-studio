@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 
 import { FileInput } from "@/components/FileInput";
 import { Footer } from "@/components/Footer";
+import { HskSetPicker, type HskSetPick } from "@/components/hsk-set/HskSetPicker";
 import { DownloadIcon } from "@/components/icons/download";
 import { IconButton } from "@/components/icons/trigger";
 import { Navbar } from "@/components/Navbar";
@@ -12,6 +13,7 @@ import { confirmDownload } from "@/lib/data/budget";
 import { downloadText } from "@/lib/download";
 import { useDictionary } from "@/lib/i18n/useLocale";
 import { appendWords, extractWords } from "@/lib/lesson/extract";
+import { hskSetEntryLines } from "@/lib/hsk-set/sets";
 import { docxText, entryLine, parseEntries, splitPaste } from "@/lib/lesson/paste";
 import { SAMPLE_TEXT, SAMPLE_WORDS } from "@/lib/lesson/sample";
 import {
@@ -163,6 +165,30 @@ export function LessonBuilder() {
     );
   }
 
+  /**
+   * "Lấy từ bộ HSK 3.0": the picked words are added to the list like pasted
+   * ones (word, Pinyin, meaning on one line), so they stay editable. An empty
+   * lesson is named after the set ("HSK 2 · Bài 1").
+   */
+  function takeHskSet(pick: HskSetPick) {
+    if (!current) return;
+    setSkipped([]);
+    const have = new Set(words);
+    const added = pick.shown.filter(([w]) => !have.has(w) && have.add(w));
+    if (added.length === 0) return setNote(dict.hskSet.already);
+    const fresh = !current.text.trim() && words.length === 0;
+    const setName = (pick.lesson ? dict.hskSet.lessonName : dict.hskSet.rangeName)
+      .replace("{level}", String(pick.level))
+      .replace("{n}", String(pick.lesson))
+      .replace("{from}", String(pick.from))
+      .replace("{to}", String(pick.to));
+    update({
+      name: fresh ? setName : current.name,
+      words: [current.words.trim(), ...hskSetEntryLines(added)].filter(Boolean).join("\n"),
+    });
+    setNote(dict.hskSet.added.replace("{n}", String(added.length)).replace("{set}", setName));
+  }
+
   async function takeDocx(file: File | undefined) {
     if (!file) return;
     const text = docxText(new Uint8Array(await file.arrayBuffer()));
@@ -294,6 +320,10 @@ export function LessonBuilder() {
                         />
                         <p className="text-sm text-ink-700">{d.paste.hint}</p>
                       </div>
+                    </div>
+
+                    <div className="mt-4">
+                      <HskSetPicker mode="append" onPick={takeHskSet} />
                     </div>
 
                     <div className="mt-4 grid gap-4 md:grid-cols-2">

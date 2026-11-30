@@ -29,7 +29,7 @@ Mở từ **Đọc hiểu** (nút **→ Tạo thẻ Anki** trong **Danh sách h�
 
 - Gõ hoặc dán vào ô lớn, **mỗi dòng một từ**; hoặc
 - bấm nút **Chọn file** dưới dòng **Hoặc tải file (.txt)** (file `.txt`, mỗi dòng một từ).
-- dùng khung **Thêm từ theo cấp HSK**: chọn **Cấp** (HSK 1 … 7-9) rồi bấm **Thêm vào danh sách** để thêm mọi từ của cấp đó vào ô lớn (thêm vào sau các từ đang có). Cấp có hơn 1000 từ (HSK 5, 6, 7-9) có thêm ô **Phần** để chọn từng phần. Ô **Bỏ qua từ đã đánh dấu “đã biết” trong Đọc hiểu** (bật sẵn) bỏ những từ bạn đã đánh dấu đã biết ở công cụ Đọc hiểu trên trình duyệt này. Dòng bên dưới cho biết đã thêm bao nhiêu từ, bỏ qua bao nhiêu.
+- mở **Lấy từ bộ HSK 3.0 làm sẵn**: bấm một cấp (**HSK 1** … **HSK 7-9**), chọn **Bài (20 từ mỗi bài)** hoặc gõ khoảng ở **Từ số** / **Đến số** (muốn cả cấp thì gõ từ 1 đến số cuối), rồi bấm **Thêm vào danh sách từ**: các từ được thêm vào sau các từ đang có trong ô lớn. Ô **Bỏ qua từ đã đánh dấu “đã biết” trong Đọc hiểu** (bật sẵn) bỏ những từ bạn đã đánh dấu đã biết ở công cụ Đọc hiểu trên trình duyệt này. Dòng bên dưới cho biết đã thêm bao nhiêu từ, bỏ qua bao nhiêu.
 
 Dòng **Số từ: … / 1000** cho biết số từ (tối đa 1000). Từ trùng lặp được tự động bỏ.
 

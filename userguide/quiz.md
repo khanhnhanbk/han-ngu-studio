@@ -23,7 +23,8 @@ Mở từ **Đọc hiểu** (nút **→ Trắc nghiệm** trong **Danh sách h�
 ### 1. Nhập từ vựng
 
 - Gõ hoặc dán vào ô lớn, **mỗi dòng một từ**; hoặc
-- bấm nút **Chọn file** dưới dòng **Hoặc tải file (.txt, .tsv)**.
+- bấm nút **Chọn file** dưới dòng **Hoặc tải file (.txt, .tsv)**; hoặc
+- mở **Lấy từ bộ HSK 3.0 làm sẵn** ở trên ô lớn: bấm một cấp HSK, chọn **Bài (20 từ mỗi bài)** hoặc gõ **Từ số** / **Đến số**, rồi bấm **Dùng các từ này**. Ô lớn được thay bằng các từ đó, sửa tiếp như thường.
 
 Dòng **Số từ: … / 200** cho biết số từ (tối đa 200). Từ trùng lặp được tự động bỏ.
 

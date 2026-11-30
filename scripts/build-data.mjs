@@ -522,6 +522,28 @@ function buildVocab() {
   return out;
 }
 
+// Levels that get a ready-made word set (must match HSK_SET_LEVELS in lib/hsk-set/sets.ts).
+const HSK_SET_LEVELS = ["1", "2", "3", "4", "5", "6", "7-9"];
+
+/**
+ * hsk/<level>.json: [[word, pinyin, meaning], …] for each HSK 3.0 level, in the
+ * order of vocab_hsk30.csv (the official list's Pinyin order, ivankra/hsk30),
+ * so "từ 1–20" / "Bài 1" mean the same words for every teacher. Polyphones keep
+ * one row per reading, as in the list. An optional 儿 ("好玩{儿}", Pinyin
+ * "hǎowánr") is written with 儿. The meaning stays empty when CVDICT lacks it.
+ */
+function buildHskSets() {
+  mkdirSync(join(OUT, "hsk"), { recursive: true });
+  const rows = readCsv("vocab_hsk30.csv");
+  for (const level of HSK_SET_LEVELS) {
+    const set = rows
+      .filter((r) => r.level.trim() === level)
+      .map((r) => [r.hanzi.trim().replace("{儿}", "儿"), r.pinyin.trim(), r.meaning.trim()]);
+    const blank = set.filter((e) => !e[2]).length;
+    write(`hsk/${level}.json`, set, `${set.length} words, ${blank} without a meaning`);
+  }
+}
+
 function write(name, data, summary) {
   const json = JSON.stringify(data);
   writeFileSync(join(OUT, name), json);
@@ -619,6 +641,7 @@ write("radicals.json", radicals, `${radicals.length} radicals`);
 const vocab = buildVocab();
 write("vocab.json", vocab, `${Object.keys(vocab).length} words`);
 buildExamples(vocab);
+buildHskSets();
 
 // Must match CVDICT_SHARDS and cvdictShard() in lib/cvdict/lookup.ts.
 const CVDICT_SHARDS = 64;
