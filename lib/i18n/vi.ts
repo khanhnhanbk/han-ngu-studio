@@ -1694,16 +1694,16 @@ export const vi = {
   support: {
     metaTitle: "Mời mình ly cà phê – Hán Ngữ Studio",
     metaDescription:
-      "Hán Ngữ Studio miễn phí, không quảng cáo. Nếu trang giúp được bạn, có thể mời người làm trang một ly cà phê bằng mã QR chuyển khoản.",
+      "Hán Ngữ Studio miễn phí, không quảng cáo. Nếu trang giúp được bạn, có thể mời người làm trang một ly cà phê bằng mã QR MoMo hoặc chuyển khoản ngân hàng.",
     title: "Mời mình ly cà phê",
     subtitle:
       "Hán Ngữ Studio miễn phí, không quảng cáo, không cần tài khoản, và sẽ luôn như vậy. Nếu trang giúp thầy cô và các bạn đỡ được chút thời gian, có thể mời mình một ly cà phê để mình có thêm sức làm tiếp.",
     bankTitle: "Chuyển khoản ngân hàng",
     bankHint: "Mở app ngân hàng, quét mã QR, tự nhập số tiền.",
     bankQrAlt: "Mã QR chuyển khoản ngân hàng",
-    momoTitle: "Ví MoMo",
-    momoHint: "Mở app MoMo, quét mã QR, tự nhập số tiền.",
-    momoQrAlt: "Mã QR ví MoMo",
+    momoTitle: "MoMo hoặc chuyển khoản",
+    momoHint: "Quét bằng app MoMo hoặc app ngân hàng nào cũng được (VietQR), tự nhập số tiền.",
+    momoQrAlt: "Mã VietQR ví MoMo của Nguyễn Văn Khánh Nhân",
     bankName: "Ngân hàng",
     account: "Số tài khoản",
     holder: "Tên người nhận",

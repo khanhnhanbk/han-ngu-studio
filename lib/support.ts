@@ -12,14 +12,10 @@ export type SupportInfo = {
   international: { label: string; url: string } | null;
 };
 
-// TODO(Novian): replace the placeholder with the real QR + account before merging.
 export const SUPPORT: SupportInfo = {
-  momo: null,
-  bank: {
-    qr: "/support/qr-placeholder.svg",
-    bank: "(chờ Novian gửi)",
-    account: "0000000000",
-    holder: "NGUYEN VAN KHANH NHAN",
-  },
-  international: null,
+  // MoMo VietQR from Novian (2026-12-02): MoMo and every bank app (Napas 247) can scan it.
+  momo: { qr: "/support/momo-vietqr.webp", name: "NGUYEN VAN KHANH NHAN" },
+  bank: null,
+  // PayPal.Me from Novian (2026-12-02), for people outside Vietnam.
+  international: { label: "paypal.me/noviannguyen", url: "https://paypal.me/noviannguyen" },
 };

@@ -39,8 +39,8 @@ function CopyRow({ label, value }: { label: string; value: string }) {
 /** The QR picture on a white tile, so it scans in dark mode too. */
 function Qr({ src, alt }: { src: string; alt: string }) {
   return (
-    <div className="mx-auto w-full max-w-[15rem] rounded-xl bg-white p-3 shadow-sm ring-1 ring-ink-900/10">
-      <Image src={src} alt={alt} width={240} height={240} unoptimized className="h-auto w-full" />
+    <div className="mx-auto w-full max-w-[17rem] overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-ink-900/10">
+      <Image src={src} alt={alt} width={514} height={556} unoptimized className="h-auto w-full" />
     </div>
   );
 }

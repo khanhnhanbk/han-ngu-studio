@@ -1691,16 +1691,16 @@ export const en: Dictionary = {
   support: {
     metaTitle: "Buy me a coffee – Hán Ngữ Studio",
     metaDescription:
-      "Hán Ngữ Studio is free with no ads. If it helps you, you can buy its maker a coffee with a bank transfer QR code.",
+      "Hán Ngữ Studio is free with no ads. If it helps you, you can buy its maker a coffee with a MoMo or bank transfer QR code.",
     title: "Buy me a coffee",
     subtitle:
       "Hán Ngữ Studio is free, has no ads, needs no account, and will stay that way. If it saves you some time, you can buy me a coffee so I can keep building it.",
     bankTitle: "Bank transfer (Vietnam)",
     bankHint: "Open your banking app, scan the QR code and enter any amount.",
     bankQrAlt: "Bank transfer QR code",
-    momoTitle: "MoMo wallet",
-    momoHint: "Open the MoMo app, scan the QR code and enter any amount.",
-    momoQrAlt: "MoMo wallet QR code",
+    momoTitle: "MoMo or bank transfer",
+    momoHint: "Scan with MoMo or any Vietnamese banking app (VietQR) and enter any amount.",
+    momoQrAlt: "MoMo VietQR code of Nguyễn Văn Khánh Nhân",
     bankName: "Bank",
     account: "Account number",
     holder: "Recipient name",
