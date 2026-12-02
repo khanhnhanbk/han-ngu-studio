@@ -19,6 +19,7 @@ export const SITEMAP_PATHS: readonly string[] = [
   "/tools/anki/guide",
   "/guide",
   "/licenses",
+  "/support",
 ];
 
 /** Absolute URL of a Vietnamese path in `locale` ("/" → the bare origin, no trailing slash). */

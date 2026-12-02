@@ -93,6 +93,7 @@ export const en: Dictionary = {
     none: "No file chosen",
   },
   nav: {
+    support: "Buy me a coffee",
     features: "Features",
     settings: "Settings",
     tools: "Tools",
@@ -409,7 +410,7 @@ export const en: Dictionary = {
     items: [
       {
         question: "Is it really free?",
-        answer: "Yes. Every tool is free, with no usage limits and no account needed.",
+        answer: "Yes. Every tool is free, with no usage limits and no account needed. If you want to support it, the \"Buy me a coffee\" link in the menu is optional and unlocks nothing.",
       },
       {
         question: "Can I use a Word file I already have?",
@@ -1632,6 +1633,7 @@ export const en: Dictionary = {
       "I am learning Chinese myself and built Hán Ngữ Studio so Vietnamese learners and teachers can prepare materials faster. If something is wrong or missing, message me on Zalo.",
     portfolio: "See my portfolio",
     zalo: "Message on Zalo",
+    support: "Buy me a coffee",
     photoAlt: "Photo of Nguyễn Văn Khánh Nhân",
   },
   cta: {
@@ -1686,6 +1688,31 @@ export const en: Dictionary = {
     own: "Names and meanings of the 214 radicals (checked against PREP's list), the example sentences with hand-checked translations, the stories in Stories (text, translations and culture notes), the suggested memory tricks in Character breakdown (drafted with AI help and reviewed over time; unreviewed ones are labelled), and the edits made to the sources above.",
     noticesLink: "Full list (THIRD-PARTY-NOTICES.md)",
   },
+  support: {
+    metaTitle: "Buy me a coffee – Hán Ngữ Studio",
+    metaDescription:
+      "Hán Ngữ Studio is free with no ads. If it helps you, you can buy its maker a coffee with a bank transfer QR code.",
+    title: "Buy me a coffee",
+    subtitle:
+      "Hán Ngữ Studio is free, has no ads, needs no account, and will stay that way. If it saves you some time, you can buy me a coffee so I can keep building it.",
+    bankTitle: "Bank transfer (Vietnam)",
+    bankHint: "Open your banking app, scan the QR code and enter any amount.",
+    bankQrAlt: "Bank transfer QR code",
+    momoTitle: "MoMo wallet",
+    momoHint: "Open the MoMo app, scan the QR code and enter any amount.",
+    momoQrAlt: "MoMo wallet QR code",
+    bankName: "Bank",
+    account: "Account number",
+    holder: "Recipient name",
+    phone: "Phone number",
+    copy: "Copy",
+    copied: "Copied",
+    internationalTitle: "Outside Vietnam?",
+    internationalHint: "Support with a Visa/Mastercard card through the link below.",
+    note: "Support is optional and unlocks nothing. Every tool stays free for everyone.",
+    otherWays: "Can't send money? Feedback or sharing the site with a colleague helps a lot too:",
+    otherWaysLink: "message me on Zalo",
+  },
   footer: {
     tagline: "Tools for learning and teaching Chinese, made for Vietnamese speakers.",
     columns: {
@@ -1699,6 +1726,7 @@ export const en: Dictionary = {
       roadmap: "Coming soon",
       legal: "Licences & privacy",
       zalo: "Feedback via Zalo",
+      support: "Buy me a coffee",
       feedback: "Feedback / report a problem (GitHub)",
     },
     rights: "Code under the MIT License; data under each source's licence.",

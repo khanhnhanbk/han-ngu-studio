@@ -86,6 +86,7 @@ export const vi = {
     none: "Chưa chọn file",
   },
   nav: {
+    support: "Mời cà phê",
     features: "Tính năng",
     settings: "Cài đặt",
     tools: "Công cụ",
@@ -404,7 +405,7 @@ export const vi = {
       {
         question: "Công cụ này có thực sự miễn phí không?",
         answer:
-          "Có. Tất cả công cụ đều miễn phí, không giới hạn số lần dùng và không cần tạo tài khoản.",
+          "Có. Tất cả công cụ đều miễn phí, không giới hạn số lần dùng và không cần tạo tài khoản. Ai muốn ủng hộ thì có nút \"Mời cà phê\" trên thanh menu, tùy lòng, không mở thêm gì.",
       },
       {
         question: "Dùng file Word có sẵn được không?",
@@ -1635,6 +1636,7 @@ export const vi = {
       "Mình đang tự học tiếng Trung và làm Hán Ngữ Studio để người Việt học, thầy cô soạn bài nhanh hơn. Thấy chỗ nào sai hay muốn thêm gì, cứ nhắn Zalo cho mình.",
     portfolio: "Xem trang cá nhân",
     zalo: "Nhắn Zalo",
+    support: "Mời mình ly cà phê",
     photoAlt: "Ảnh của Nguyễn Văn Khánh Nhân",
   },
   cta: {
@@ -1689,6 +1691,31 @@ export const vi = {
     own: "Tên và nghĩa 214 bộ thủ (đối chiếu danh sách của PREP), các câu ví dụ có bản dịch kiểm tra tay, các truyện trong Truyện đọc (truyện, bản dịch và Góc văn hóa), các mẹo nhớ gợi ý trong Chiết tự (soạn với trợ giúp AI và được kiểm duyệt dần; mẹo chưa kiểm duyệt có nhãn “gợi ý”), và những chỉnh sửa trên các nguồn ở trên.",
     noticesLink: "Danh sách đầy đủ (THIRD-PARTY-NOTICES.md)",
   },
+  support: {
+    metaTitle: "Mời mình ly cà phê – Hán Ngữ Studio",
+    metaDescription:
+      "Hán Ngữ Studio miễn phí, không quảng cáo. Nếu trang giúp được bạn, có thể mời người làm trang một ly cà phê bằng mã QR chuyển khoản.",
+    title: "Mời mình ly cà phê",
+    subtitle:
+      "Hán Ngữ Studio miễn phí, không quảng cáo, không cần tài khoản, và sẽ luôn như vậy. Nếu trang giúp thầy cô và các bạn đỡ được chút thời gian, có thể mời mình một ly cà phê để mình có thêm sức làm tiếp.",
+    bankTitle: "Chuyển khoản ngân hàng",
+    bankHint: "Mở app ngân hàng, quét mã QR, tự nhập số tiền.",
+    bankQrAlt: "Mã QR chuyển khoản ngân hàng",
+    momoTitle: "Ví MoMo",
+    momoHint: "Mở app MoMo, quét mã QR, tự nhập số tiền.",
+    momoQrAlt: "Mã QR ví MoMo",
+    bankName: "Ngân hàng",
+    account: "Số tài khoản",
+    holder: "Tên người nhận",
+    phone: "Số điện thoại",
+    copy: "Sao chép",
+    copied: "Đã chép",
+    internationalTitle: "Ở nước ngoài?",
+    internationalHint: "Ủng hộ bằng thẻ Visa/Mastercard qua liên kết dưới đây.",
+    note: "Ủng hộ là tùy lòng, không mở thêm tính năng nào. Mọi công cụ vẫn miễn phí cho tất cả mọi người.",
+    otherWays: "Không tiện chuyển khoản? Góp ý hay chia sẻ trang cho đồng nghiệp cũng là ủng hộ lớn rồi:",
+    otherWaysLink: "nhắn mình qua Zalo",
+  },
   footer: {
     tagline: "Công cụ học và dạy tiếng Trung cho người Việt.",
     columns: {
@@ -1702,6 +1729,7 @@ export const vi = {
       roadmap: "Sắp ra mắt",
       legal: "Giấy phép và quyền riêng tư",
       zalo: "Góp ý qua Zalo",
+      support: "Mời mình ly cà phê",
       feedback: "Góp ý / báo lỗi (GitHub)",
     },
     rights: "Mã nguồn theo giấy phép MIT; dữ liệu theo giấy phép của từng nguồn.",

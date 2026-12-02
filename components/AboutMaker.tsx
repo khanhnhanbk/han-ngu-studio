@@ -2,13 +2,14 @@
 
 import Image from "next/image";
 
-import { useDictionary } from "@/lib/i18n/useLocale";
+import { useDictionary, useHref } from "@/lib/i18n/useLocale";
 import { PORTFOLIO_URL, ZALO_URL } from "@/lib/links";
 
 /** "Who made this site": a real person behind the tools (photo from the owner's portfolio). */
 export function AboutMaker() {
   const dict = useDictionary();
   const t = dict.maker;
+  const href = useHref();
   return (
     <section id="maker" className="section">
       <div className="container-page">
@@ -35,6 +36,9 @@ export function AboutMaker() {
               </a>
               <a href={ZALO_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary px-3 py-2 text-sm">
                 {t.zalo}
+              </a>
+              <a href={href("/support")} className="btn-secondary px-3 py-2 text-sm">
+                {t.support}
               </a>
             </div>
           </div>
