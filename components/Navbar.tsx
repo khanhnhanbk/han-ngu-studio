@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { SpeechNavButton } from "@/components/speech/SpeechNavButton";
+import { CoffeeIcon } from "@/components/support/CoffeeIcon";
 import { useDictionary, useHref } from "@/lib/i18n/useLocale";
 import { TOOL_GROUPS } from "@/lib/links";
 
@@ -14,7 +15,7 @@ import { SettingsMenu, SettingsPanel } from "./SettingsMenu";
 
 /**
  * Kept short on purpose: Công cụ ▾ and one link on the left; on the right only
- * the sound switch and ⚙ (language, Giản thể / Phồn thể, pronunciation, theme).
+ * Mời cà phê (/support), the sound switch and ⚙ (language, Giản thể / Phồn thể, pronunciation, theme).
  */
 export function Navbar() {
   const dict = useDictionary();
@@ -108,6 +109,14 @@ export function Navbar() {
         </nav>
 
         <div className="ml-auto hidden items-center gap-2 lg:flex">
+          {/* Same size and look as the sound switch next to it. */}
+          <a
+            href={href("/support")}
+            className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-ink-50 px-3 py-1.5 text-sm font-medium text-ink-700 transition hover:text-ink-900"
+          >
+            <CoffeeIcon size={16} aria-hidden />
+            <span>{dict.nav.support}</span>
+          </a>
           <SpeechNavButton />
           <SettingsMenu />
         </div>
@@ -163,6 +172,14 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
+            <a
+              href={href("/support")}
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-ink-700 hover:bg-ink-50"
+            >
+              <CoffeeIcon size={16} aria-hidden />
+              {dict.nav.support}
+            </a>
             <p className="mt-2 border-t border-ink-900/10 px-3 pt-4 text-xs font-semibold uppercase tracking-wide text-ink-500">
               {dict.nav.settings}
             </p>

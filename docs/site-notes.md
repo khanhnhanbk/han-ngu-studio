@@ -12,6 +12,7 @@
 - Search engines: `app/robots.ts` → `/robots.txt` (allow all, points to the sitemap) and `app/sitemap.ts` → `/sitemap.xml`, both static. The page list is `SITEMAP_PATHS` in `lib/seo/sitemap.ts` (every page in vi + `/en` with hreflang, hidden tools left out); `lib/seo/sitemap.test.ts` fails when a new `app/**/page.tsx` is missing from it.
 - Structured data (JSON-LD): home = `WebSite` + `Organization` (`SiteJsonLd` in `app/page.tsx`, `app/en/page.tsx`; page body in `components/HomePage.tsx`), each tool = free `WebApplication` + `BreadcrumbList` (`ToolJsonLd` in the Vietnamese tool `layout.tsx` and the `/en` page; Anki puts it in `page.tsx` because its layout also wraps `/tools/anki/guide`). Builders in `lib/seo/jsonld.ts`, text from `seo`/`features` in lib/i18n. Never add ratings, reviews or counts; `lib/seo/jsonld.test.ts` checks every tool route has it.
 - Do not invent statistics, reviews or features that do not exist in the UI.
+- Tips page `/support` (+ `/en/support`, "Mời cà phê", Novian 2026-12-02, modelled on cornok.vercel.app/donate): `components/support/SupportPage.tsx`, linked from the Navbar (desktop right, phone menu), the footer, the "Ai làm trang này" card and the free-FAQ answer. QR pictures and account details live only in `lib/support.ts` + `public/support/` (static, nothing fetched); a method set to `null` is hidden. Never invent an account number: Novian gives them.
 
 
 ## User guide

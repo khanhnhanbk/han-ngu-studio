@@ -28,6 +28,7 @@ export function Footer() {
         { label: dict.footer.links.legal, href: href("/licenses"), external: false },
         { label: dict.footer.links.zalo, href: ZALO_URL, external: true },
         { label: dict.footer.links.feedback, href: feedbackUrl(), external: true },
+        { label: dict.footer.links.support, href: href("/support"), external: false },
       ],
     },
   ];
